@@ -1,0 +1,444 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #070817;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 6%;
+    background: #090b20;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+    color: #a78bfa;
+    letter-spacing: 3px;
+}
+
+nav {
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #a78bfa;
+}
+
+.hero {
+    height: 85vh;
+    position: relative;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+}
+
+.hero video {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    top: 0;
+    left: 0;
+}
+
+.hero-overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(4, 5, 25, 0.7);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    padding: 8%;
+    max-width: 850px;
+}
+
+.small-title {
+    color: #a78bfa;
+    letter-spacing: 4px;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 70px;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #a78bfa;
+}
+
+.hero-content p {
+    font-size: 19px;
+    line-height: 1.8;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 15px 30px;
+    background: #8055dc;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background: #a78bfa;
+    transform: scale(1.08);
+}
+
+.introduction,
+.machine,
+.challenges,
+.future-ai {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    padding: 100px 8%;
+}
+
+.intro-text,
+.machine div,
+.challenges div,
+.future-ai div {
+    flex: 1;
+    min-width: 0;
+}
+
+.introduction img,
+.machine img,
+.challenges img,
+.future-ai img {
+    width: 48%;
+    border-radius: 20px;
+    object-fit: cover;
+    transition: 0.4s;
+}
+
+.introduction img:hover,
+.machine img:hover,
+.challenges img:hover,
+.future-ai img:hover {
+    transform: scale(1.04);
+}
+
+.introduction p,
+.machine p,
+.challenges p,
+.future-ai p {
+    color: #b8b8ca;
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+.how {
+    padding: 100px 8%;
+    background: #10112b;
+    text-align: center;
+}
+
+.section-description {
+    color: #b8b8ca;
+    margin-bottom: 45px;
+    line-height: 1.8;
+}
+
+.how-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.how-card {
+    flex: 1;
+    min-width: 200px;
+    padding: 35px 25px;
+    background: #171934;
+    border-radius: 18px;
+    border: 1px solid #29204d;
+    transition: 0.3s;
+}
+
+.how-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 25px #7040c5;
+}
+
+.how-card span {
+    color: #a78bfa;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.how-card h3 {
+    margin: 20px 0;
+}
+
+.how-card p {
+    color: #b8b8ca;
+    line-height: 1.8;
+}
+
+.types {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+    padding: 100px 8%;
+    background: #090b20;
+}
+
+.types-video {
+    flex: 1;
+    min-width: 0;
+}
+
+.types-video video {
+    display: block;
+    width: 100%;
+    height: 550px;
+    object-fit: cover;
+    border-radius: 20px;
+    transition: 0.4s;
+}
+
+.types-video video:hover {
+    transform: scale(1.03);
+}
+
+.types-text {
+    flex: 1;
+    min-width: 0;
+}
+
+.types-text h2 {
+    font-size: 38px;
+    margin-bottom: 25px;
+}
+
+.types-text p {
+    color: #b8b8ca;
+    line-height: 1.9;
+    margin-bottom: 18px;
+    font-size: 16px;
+}
+
+.types-text strong {
+    color: #a78bfa;
+}
+
+.applications {
+    padding: 100px 8%;
+    text-align: center;
+}
+
+.application-container {
+    display: flex;
+    gap: 25px;
+    margin-top: 45px;
+    flex-wrap: wrap;
+}
+
+.application-card {
+    flex: 1;
+    min-width: 220px;
+    background: #11132d;
+    border-radius: 18px;
+    overflow: hidden;
+    padding-bottom: 30px;
+    transition: 0.3s;
+}
+
+.application-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 25px #7040c5;
+}
+
+.application-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    transition: 0.4s;
+}
+
+.application-card:hover img {
+    transform: scale(1.08);
+}
+
+.application-card h3 {
+    color: #a78bfa;
+    margin: 25px 15px 15px;
+}
+
+.application-card p {
+    color: #b8b8ca;
+    line-height: 1.8;
+    padding: 0 20px;
+}
+
+.machine {
+    background: #10112b;
+}
+
+.benefits {
+    padding: 100px 8%;
+    text-align: center;
+}
+
+.benefit-container {
+    display: flex;
+    gap: 25px;
+    margin-top: 45px;
+    flex-wrap: wrap;
+}
+
+.benefit-card {
+    flex: 1;
+    min-width: 200px;
+    padding: 35px 25px;
+    background: #11132d;
+    border: 1px solid #29204d;
+    border-radius: 18px;
+    transition: 0.3s;
+}
+
+.benefit-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 25px #7040c5;
+}
+
+.benefit-card h3 {
+    color: #a78bfa;
+    margin-bottom: 18px;
+}
+
+.benefit-card p {
+    color: #b8b8ca;
+    line-height: 1.8;
+}
+
+.challenges {
+    background: #10112b;
+}
+
+.quote {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.quote h2 {
+    color: #a78bfa;
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.quote p {
+    color: #b8b8ca;
+    font-size: 18px;
+}
+
+footer {
+    background: #090b20;
+    text-align: center;
+    padding: 55px 20px;
+}
+
+footer h2 {
+    color: #a78bfa;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+footer p {
+    color: #aaaabe;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin: 25px 0;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    color: #a78bfa;
+}
+
+.copyright {
+    font-size: 13px;
+    margin-top: 30px;
+}
+
+@media (max-width: 800px) {
+    header {
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 45px;
+    }
+
+    .introduction,
+    .types,
+    .machine,
+    .challenges,
+    .future-ai {
+        flex-direction: column;
+    }
+
+    .introduction img,
+    .machine img,
+    .challenges img,
+    .future-ai img {
+        width: 100%;
+    }
+
+    .types-video,
+    .types-text {
+        width: 100%;
+    }
+
+    .types-video video {
+        height: 350px;
+    }
+
+    h2 {
+        font-size: 30px;
+    }
+}
